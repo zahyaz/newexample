@@ -1,0 +1,132 @@
+.card:hover {
+  transform: scale(1.5);
+}
+
+/*
+.card {
+  transform: rotateX(45deg);
+}
+.card {
+  transform: rotateY(45deg);
+}
+
+
+.card {
+  transform: scale(1.5);
+}
+.card {
+  transform: scaleX(2);
+}
+.card {
+  transform: scaleY(0.5);
+}
+  */
+
+.button {
+  background-color: blue;
+  transition: background-color 2s ease;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: solid 2px rgb(175, 12, 225);
+  text-shadow: 20px 20px 20px rgba(236, 9, 9, 0.5);
+}
+
+.button:hover {
+  background-color: red;
+}
+
+.image-container {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-container img {
+  width: 50%;
+  transition: transform 0.3s ease;
+}
+
+.image-container:hover img {
+  transform: scale(1.1);
+}
+
+.card {
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+  transform: scale(1);
+  transition: all 1s ease;
+}
+
+.card:hover {
+  background-color: #f8f9fa;
+  box-shadow: 0 4px 8px rgba(255, 2, 2, 0.9), 0 12px 2px rgba(0, 4, 255, 0.9);
+  transform: scale(1.8);
+}
+
+.gradient-bg {
+  background: linear-gradient(to right, #3498db, #2ecc71);
+}
+
+.gradient-bg--vertical {
+  background: linear-gradient(to bottom, #e74c3c, #d4cbbd);
+}
+
+.gradient-bg--diagonal {
+  background: linear-gradient(45deg, #9b59b6, #3498db);
+}
+
+.gradient-bg--angle {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.sunset-gradient {
+  background: linear-gradient(to bottom, #ff3301 0%, #000000 50%, #86a8e7 100%);
+}
+
+.rainbow-gradient {
+  background: linear-gradient(
+    90deg,
+    #ff0000 0%,
+
+    #ffff00 33.33%,
+    #00ff00 50%,
+
+    #ff0080 100%
+  );
+}
+
+.radial-bg {
+  background: radial-gradient(circle, #3498db, #ff0202);
+}
+
+.spotlight {
+  background: radial-gradient(
+    circle at 50% 50%,
+    #ffffff 0%,
+    #3498db 50%,
+    #2c3e50 100%
+  );
+}
+
+.elliptical {
+  background: radial-gradient(ellipse at center, #e74c3c 0%, #c0392b 100%);
+}
+
+.animated-gradient {
+  background: linear-gradient(45deg, #3498db, #e74c3c, #f39c12, #2ecc71);
+  background-size: 400% 400%;
+  animation: gradientShift 3s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
